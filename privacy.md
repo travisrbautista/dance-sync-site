@@ -36,6 +36,10 @@ Limited Use
 
 Dance Sync uses accessed information only to provide its disclosed user-facing synchronization functionality and related operational behavior. It does not transfer user data for advertising, profiling, credit, or unrelated purposes.
 
+The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+In accordance with those requirements, Dance Sync limits use of accessed data to providing and improving its single user-facing purpose. Dance Sync does not sell user data, use it for personalized advertising, transfer it to data brokers or other information resellers, use it to determine creditworthiness, or permit humans to access user data except where required by law or expressly authorized by the user.
+
 Contact
 
 For questions or support, use the support link provided on the Dance Sync Chrome Web Store listing or GitHub repository.
